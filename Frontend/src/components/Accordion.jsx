@@ -18,29 +18,29 @@ const Accordion = () => {
         console.log(accordionIdx)
     }, [accordionIdx])
     return (
-        <div>
+        <div className="Accordion-container">
             <div>
-                <h1>Accordion</h1>
+                <h1 className="Accordion-title">Accordion</h1>
             </div>
             <div>
                 {
                     data.map((item) => {
                         return (
-                            <>
-                                <div key={item.id} onClick={() => {
+                            <React.Fragment key={item.id}>
+                                <div className="Accordion-item" onClick={() => {
                                     handleAccordion(item.id)
                                 }}>
-                                    <h3>{item.question}</h3>
+                                    <h3 className="Accordion-question">{item.question}</h3>
                                 </div>
 
                                 <div>
                                     {
                                         accordionIdx.includes(item.id) && (
-                                            <p>{item.answer}</p>
+                                            <p className="Accordion-answer">{item.answer}</p>
                                         )
                                     }
                                 </div>
-                            </>
+                            </React.Fragment>
                         )
                     })
                 }

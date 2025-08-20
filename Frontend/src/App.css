@@ -11,9 +11,11 @@
   will-change: filter;
   transition: filter 300ms;
 }
+
 .logo:hover {
   filter: drop-shadow(0 0 2em #646cffaa);
 }
+
 .logo.react:hover {
   filter: drop-shadow(0 0 2em #61dafbaa);
 }
@@ -22,6 +24,7 @@
   from {
     transform: rotate(0deg);
   }
+
   to {
     transform: rotate(360deg);
   }
@@ -39,4 +42,70 @@
 
 .read-the-docs {
   color: #888;
+}
+
+/* Accordion Styles */
+.Accordion-container {
+  max-width: 600px;
+  margin: 40px auto;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  padding: 24px;
+}
+
+.Accordion-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 24px;
+  color: #333;
+}
+
+.Accordion-item {
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+  transition: background 0.2s;
+  padding: 16px 0;
+}
+
+.Accordion-item:hover {
+  background: #f9f9f9;
+}
+
+.Accordion-question {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #222;
+  margin: 0;
+}
+
+.Accordion-answer {
+  padding: 12px 0 0 0;
+  color: #555;
+  font-size: 1rem;
+  animation: fadeIn 0.3s;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .Accordion-container {
+    max-width: 95vw;
+    padding: 12px;
+  }
+
+  .Accordion-title {
+    font-size: 1.5rem;
+  }
 }
